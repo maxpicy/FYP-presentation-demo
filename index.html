@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Demo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<header class="top">
+  <b class="brand">Demo</b>
+  <nav class="tabs" id="tabs" role="tablist"></nav>
+</header>
+
+<main id="pipe" class="view">
+  <div class="main">
+    <div class="board"><svg id="flow" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Animated page of the pipeline"></svg></div>
+    <aside class="steps" aria-label="Steps">
+      <div class="steps-head"><span class="eyebrow" id="pageGroup"></span></div>
+      <h2 id="pageTitle"></h2>
+      <ol id="steplist"></ol>
+      <div class="pick" id="emoBox"><span class="eyebrow you">Emotion we write in</span><div id="emoPick" class="seg you"></div></div>
+      <div class="steps-ctrl">
+        <button class="btn" id="prev">&lsaquo; Back</button>
+        <button class="btn" id="again">Replay</button>
+        <button class="btn" id="next">Next &rsaquo;</button>
+        <button class="btn wide" id="all">&#9654; Play this page</button>
+        <div id="speedPick" class="seg small wide"></div>
+      </div>
+      <div class="legend" aria-label="Legend">
+        <span><i class="lg-model"></i>our model</span><span><i class="lg-tool"></i>ready-made tool</span><span><i class="lg-text"></i>text</span>
+        <span><i class="lg-reason"></i>reasoning</span><span><i class="lg-you"></i>written in by us</span><span><i class="lg-sound"></i>sound</span>
+      </div>
+      <p class="foot">Everything shown is real: clips of our data with their measurements and codes, the training log, and a recorded run of our model. <span class="kbd">Keys: &larr; &rarr; step &middot; space replay &middot; 1 to 8 page</span></p>
+    </aside>
+  </div>
+</main>
+
+<main id="listen" class="view" hidden>
+  <section class="bar">
+    <div class="group"><span class="glabel">Clips</span><div id="secPick" class="seg"></div></div>
+    <div class="spacer"></div>
+    <div class="group"><span class="loud">All clips are matched in loudness</span></div>
+  </section>
+  <section id="secBody" class="secbody"></section>
+</main>
+
+<script src="data.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>
